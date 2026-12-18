@@ -1,7 +1,7 @@
-import Login19 from "./components/Login19";
+import Registration from "./components/Registration";
 
 function App() {
-  return <Login19 />;
+  return <Registration />;
 }
 
 export default App;
